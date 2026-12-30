@@ -1,35 +1,50 @@
-## Hi, I'm Dinesh ✨
+<img src="./assets/hero.svg" width="100%" alt="Dinesh Choudhary, full stack engineer. A swordsman in black and crimson robes draws an arc of plum blossoms above misty peaks at sunrise.">
 
-🚀 A passionate **Full-Stack Developer** from India  <br>
-🎯 Focused on building **AI-powered web apps**, **scalable cloud solutions**,
----
+I'm a full stack engineer with about 3 years of experience owning production systems end to end, from PostgreSQL schemas and FastAPI services to React and Next.js interfaces. Give me a vague or broken workflow: I find the root cause and ship the fix.
 
-## 📚 Currently Learning
+**Now:** Full Stack Developer at Antarmanh Consulting, Gurugram · [LinkedIn](https://www.linkedin.com/in/dinesh--choudhary)
 
-- 🤖 **AI Automation Workflows** using OpenAI, LangChain, and cloud services  
-- 💼 **Building and Scaling SaaS Products** with authentication, payments, and tenant-based architecture
+## Battles won
 
----
+<img src="./assets/feats.svg" width="100%" alt="A swordsman cuts an arc of plum blossoms. A 28,000-row import cut from 20 minutes to 12 seconds. Razorpay payments that land exactly once. More than 50 pull requests across 4 repositories.">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/dineshc735b44ba/) 
+## Techniques
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) 
-![React Flow](https://img.shields.io/badge/reactflow-ff0072?style=for-the-badge&logo=react&logoColor=white) 
-![FastAPI](https://img.shields.io/badge/fastapi-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+<img src="./assets/skills.svg" width="100%" alt="Skills in two groups. Sword arts: languages, frontend and testing. Inner energy: backend, data, integrations and cloud. The full list is in the text below.">
 
+<details>
+<summary>Skills as text</summary>
 
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Frontend:** React, Next.js, TanStack Query, React Hook Form, Zod, Zustand, Tailwind CSS, Radix UI
+- **Backend:** FastAPI, Node.js, Express, Celery, Pydantic, WebSockets, WebRTC
+- **Data:** PostgreSQL, Redis, MongoDB, SQLAlchemy, Alembic, Firestore
+- **Integrations and auth:** Razorpay, Webhooks, OAuth 2.0, JWT, RBAC
+- **Cloud:** AWS S3, EC2, Docker, Nginx, CI/CD
+- **Testing and debugging:** Pytest, Playwright, Sentry, PostHog, Postman, Claude Code
 
+</details>
+
+## Training record
+
+**Antarmanh Consulting**, Full Stack Developer, Feb 2026 to present
+
+- Built usage metering and quotas on a transactional ledger, with race conditions removed by atomic PostgreSQL updates.
+- Secured multi-tenant data with role-based access, audit logging and instant session revocation through Redis.
+- Stood up the Next.js 16 and React 19 admin panel from scratch.
+
+**MTax Business Advisor**, Software Developer, Jan 2024 to Jan 2026
+
+- Built real-time communication: WebRTC peer-to-peer video, WebSocket chat and live document streaming.
+- Delivered a role-based React dashboard with virtualized data and a drag-and-drop grid.
+
+## Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Vibesnap](https://github.com/dinesht2000/Vibesnap) ([live](https://vibesnap-rouge.vercel.app)) | Social app with real-time feeds, infinite scroll, image and video posts | React, TypeScript, Firebase |
+| [React-admin](https://github.com/dinesht2000/React-admin) | User admin dashboard with roles, CSV import and export | React Admin, FastAPI, PostgreSQL |
+| [AI-powered RFP management](https://github.com/dinesht2000/AI-powered-RFP-Management) | Handles RFPs, vendors and emailed proposals, with AI-assisted comparison | TypeScript, Express, MongoDB |
+| [LinkSphere](https://github.com/dinesht2000/LinkSphere) | Chat and video calls between friends | React, Node.js, Stream |
+
+<sub>Original artwork made with AI, inspired by my favourite manhwa, Return of the Mount Hua Sect.</sub>
